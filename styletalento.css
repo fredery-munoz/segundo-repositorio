@@ -1,0 +1,112 @@
+:root {
+    /*colores de la identidad grafica*/
+    /*las variables siempre empiezan con --*/
+    --color-azul-talento-tech: #4a00ff;
+    --color-blanco-talento-tech: #d1dbff;
+    --color-negro-talento-tech: black;
+    /*dimensiones de las fuentes*/
+    --tamano-small-talento-tech: 14px;
+    --tamano-large-talento-tech: 30px;
+    --tamano-medio-talento-tech: 20px;
+}
+
+body {
+    margin: 10px;
+    font-family: "Nunito Sans", sans-serif;
+}
+.login {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    place-items: center;
+    flex-grow: 1;
+}
+.form-container{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    width: 800px;
+    justify-items: center;
+}
+.logo-tech {
+    width: 500px;
+    margin-bottom: 50px;
+    justify-self: center;
+    background: var(--color-azul-talento-tech);
+    border-radius: 15px;
+}
+.titulo {
+    font-size: var(--tamano-large-talento-tech);
+    margin-bottom: 24px;
+    text-align: center;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+}
+input {
+    background-color: var(--color-blanco-talento-tech);
+    border: none;
+    border-radius: 10px;
+    height: 40px;
+    font-size: var(--tamano-small-talento-tech);
+    padding: 6px 12px;
+    margin-bottom: 30px;
+}
+.primary-button {
+    background-color: var(--color-azul-talento-tech);
+    border-radius: 10px;
+    height: 50px;
+    cursor: pointer; /*para cuando pase por el boton le aparezca la manito*/
+    font-size: var(--tamano-medio-talento-tech);
+    font-weight: bold;/*colocarle negrilla al texto*/
+    margin: 18px;
+    color: var(--color-blanco-talento-tech);
+    border: 0;
+}
+.texto1 {
+    text-align: center;
+    font-size: var(--tamano-small-talento-tech);
+}
+.limpiador{
+    text-align: center;
+    font-size: var(--tamano-small-talento-tech);
+}
+.segunda-parte {
+    margin: 10px;
+    flex-basis: 250px;
+    flex-shrink: 0;/*para que no se desaparezca cuando se ponga pequeña la pantalla*/
+    padding: 10px;
+}
+@media(max-width:200px){
+    .login, .segunda-parte {
+    flex-basis: 100%;
+ }
+}
+.olvido-contra {
+    background: aqua;
+    display: grid;
+    text-align: center;
+    justify-items: center;
+}
+.input1{
+    padding: 6px 75px;
+    text-align: center;
+}
+.usuario-nuevo{
+    margin: 10px;
+    background: black;
+    justify-items: center;
+    text-align: center;
+    color: white;
+}
+.form2 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;   
+}
+.registrar-button{
+    height: 50px;
+    background-color: aqua;
+}
